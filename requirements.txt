@@ -1,0 +1,4 @@
+streamlit
+pymango
+google-generativeai
+textblob
